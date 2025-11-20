@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "/home/leogurdu/.cache/pypoetry/virtualenvs/reflection-agent-La_8IUCh-py3.12",
+  "python.venvPath": "/home/leogurdu/.cache/pypoetry/virtualenvs",
+  "python.analysis.extraPaths": [
+    "src"
+  ]
+}
